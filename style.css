@@ -1,0 +1,142 @@
+
+
+main {
+    width: 100%;
+    height: 100vh;
+    /* background-image: linear-gradient(to top, black, yellow); */
+    background-image: url(image\ 5\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.media-main {
+    width: 100%;
+    height: 100vh;
+    /* background-image: linear-gradient(to top, black, yellow); */
+    background-image: url();
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qator1{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.pc {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    width: 235px;
+    height: 73px;
+    background-color: #F1A900;
+}
+.console{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    width: 235px;
+    height: 73px;
+    background-color: black;
+    color: white;
+}
+.buttonlar{
+    display: block;
+}
+.erangel{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+    width: 920px;
+    height: 140px;
+    background-color: #F1A90054;
+    color: white;
+    margin-top: 50px;
+}
+header{
+    height: 82px;
+    display: flex;
+   justify-content: space-between;
+    background-color: black ;
+    align-items: center;
+}
+.header-logo img{
+    margin-left: 30px;
+    
+}
+.header-right{
+    display: flex;
+    gap: 10px;
+    margin-top: 0px;
+}
+.header-right p{
+    color: azure;
+    margin-top: 30px;
+}
+.cla{
+    color: black;
+    background-color: #F1A900;
+    width: 192px;
+height: 82px;
+display: flex;
+justify-content: center;
+align-items: center ;
+margin-right:55px ;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.cls63{
+    width: 30px;
+    height: 30px;
+}
+.m5{
+    width: 10px;
+    height: 10px;
+}
+.cls63{
+    margin-top: 20px;
+}
+.m5{
+    margin-top:30px;
+}
+.as-1{
+    display: flex;
+    justify-content: space-evenly;
+    background-color:  #222222;
+    height: 44px;
+    align-items: center;
+}
+.as-1 a{
+    color: aliceblue;
+    text-decoration: none;
+}
+footer{
+background-color: black;
+height: 101px;
+display: flex;
+}
+.div-ota{
+    display: flex;
+    align-items: center;
+}
+.logo-foot{
+    margin-left: 1163px;
+    gap: 40px;
+    display: flex;
+}
+.logo-foot img{
+    width: 24px;
+    height: 24px;
+}
+.img-foot{
+    margin-left: 50px;
+}
